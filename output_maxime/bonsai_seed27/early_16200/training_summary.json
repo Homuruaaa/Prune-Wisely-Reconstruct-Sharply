@@ -1,0 +1,95 @@
+{
+  "dog_start_iter": 16200,
+  "final_gaussians": 10000,
+  "model_ply_bytes": 2641638,
+  "training_seconds": 3937.6940812,
+  "setup_and_training_seconds": 3967.147815,
+  "pruning_events": [
+    {
+      "iteration": 15700,
+      "before": 2499377,
+      "after": 1254689
+    },
+    {
+      "iteration": 17700,
+      "before": 1254689,
+      "after": 632345
+    },
+    {
+      "iteration": 18200,
+      "before": 632345,
+      "after": 321173
+    },
+    {
+      "iteration": 18700,
+      "before": 321173,
+      "after": 165587
+    },
+    {
+      "iteration": 19200,
+      "before": 165587,
+      "after": 10000
+    }
+  ],
+  "options": {
+    "sh_degree": 3,
+    "source_path": "C:\\Users\\maxim\\Documents\\GitHub\\Prune-Wisely-Reconstruct-Sharply\\bonsai",
+    "model_path": "output\\bonsai_seed27\\early_16200",
+    "images": "images",
+    "depths": "",
+    "resolution": 4,
+    "white_background": true,
+    "train_test_exp": false,
+    "data_device": "cuda",
+    "eval": true,
+    "iterations": 40000,
+    "position_lr_init": 0.00016,
+    "position_lr_final": 1.6e-06,
+    "position_lr_delay_mult": 0.01,
+    "position_lr_max_steps": 30000,
+    "feature_lr": 0.0025,
+    "opacity_lr": 0.025,
+    "scaling_lr": 0.005,
+    "rotation_lr": 0.001,
+    "exposure_lr_init": 0.01,
+    "exposure_lr_final": 0.001,
+    "exposure_lr_delay_steps": 0,
+    "exposure_lr_delay_mult": 0.0,
+    "percent_dense": 0.01,
+    "lambda_dssim": 0.2,
+    "densification_interval": 100,
+    "opacity_reset_interval": 3000,
+    "densify_from_iter": 500,
+    "densify_until_iter": 15000,
+    "densify_grad_threshold": 0.0002,
+    "depth_l1_weight_init": 1.0,
+    "depth_l1_weight_final": 0.01,
+    "random_background": false,
+    "optimizer_type": "default",
+    "pruning_interval": 500,
+    "pruning_interval_maximum": 1500,
+    "pruning_target": 10000,
+    "dog_start_iter": 16200,
+    "pruning_start_iter": 15200,
+    "pruning_stop_iter": 25200,
+    "convert_SHs_python": false,
+    "compute_cov3D_python": false,
+    "debug": false,
+    "antialiasing": false,
+    "ip": "127.0.0.1",
+    "beta": 0.99,
+    "port": 6009,
+    "debug_from": -1,
+    "detect_anomaly": false,
+    "test_iterations": [],
+    "save_iterations": [
+      40000,
+      40000
+    ],
+    "quiet": false,
+    "disable_viewer": true,
+    "checkpoint_iterations": [],
+    "start_checkpoint": null,
+    "seed": 27
+  }
+}

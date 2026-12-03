@@ -1,0 +1,1 @@
+Namespace(data_device='cuda', depths='', eval=True, images='images', model_path='output\\room_seed42\\early_18200', resolution=4, sh_degree=3, source_path='C:\\Users\\maxim\\Documents\\GitHub\\Prune-Wisely-Reconstruct-Sharply\\room', train_test_exp=False, white_background=True)
