@@ -1,5 +1,7 @@
 # CSI5341 Final Project - Group 11
 
+To view our results, switch to the "maxime-results" branch, then navigate to the output_maxime and output_jill folders.
+
 To install this project, first follow the installation steps from the original "Prune Wisely, Reconstruct Sharply" repository below.
 
 Then, run the following command to start the experiment:
