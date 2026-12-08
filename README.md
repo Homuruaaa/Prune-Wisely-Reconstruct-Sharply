@@ -1,3 +1,47 @@
+# CSI5341 Final Project - Group 11
+
+To install this project, first follow the installation steps from the original "Prune Wisely, Reconstruct Sharply" repository below.
+
+Then, run the following command to start the experiment:
+
+```bash
+ python run_activation_experiment.py -s ~/datasets/lego -o output/lego_pair_seed0 -r 4 --white_background --seed 0 --pruning_target 10000
+```
+
+`~/datasets/lego` is the dataset path
+
+This will output a `.csv` file with post_pruning and late_pruning.
+
+Then, rerun the command with `--sweep` to train the early activation models.
+
+Dataset:
+
+``` bash
+python -m pip install huggingface_hub
+```
+
+```bash
+python - <<'PY'
+from huggingface_hub import snapshot_download
+from pathlib import Path
+
+snapshot_download(
+    repo_id="rishitdagli/nerf-gs-datasets",
+    repo_type="dataset",
+    allow_patterns="lego/*",
+    local_dir=str(Path.home() / "datasets")
+)
+PY
+```
+
+Change the `allow_patterns="lego/*",` to download other scenes.
+
+https://huggingface.co/datasets/rishitdagli/nerf-gs-datasets/tree/main
+
+Below this line is the original README
+
+---
+
 # Prune Wisely, Reconstruct Sharply
 
 Official implementation of the CVPR 2026 paper:
